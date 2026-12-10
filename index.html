@@ -7,7 +7,7 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="AI 看板">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://cdn-icons-png.flaticon.com; connect-src https://script.google.com https://script.googleusercontent.com; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://cdn-icons-png.flaticon.com; connect-src 'self'; base-uri 'none'; form-action 'none'">
 <link rel="apple-touch-icon" href="https://cdn-icons-png.flaticon.com/512/2534/2534433.png">
 <title>AI LLM 投資看板</title>
 <script src="https://cdn.jsdelivr.net/npm/marked@15.0.12/lib/marked.umd.js" integrity="sha384-fGlgqlm/GUgiVEyV6lvBJbxjprBPT1g0VoE9o/FjCWntEwOQYGqANQdFeFlqbObP" crossorigin="anonymous"></script>
@@ -105,7 +105,7 @@
       <div class="legend" id="alloc-legend"></div>
     </div>
     <div class="section section-bg">
-      <div class="section-title">💼 當前持倉 <span class="chip" style="background:#e2e8f0;color:#475569">今日漲跌</span></div>
+      <div class="section-title">💼 當前持倉 <span class="chip" id="change-chip" style="background:#e2e8f0;color:#475569" hidden>今日漲跌</span></div>
       <div class="holdings" id="holdings"></div>
     </div>
     <div class="section" id="video-section" hidden>
@@ -125,8 +125,8 @@
 <script>
 (function () {
   'use strict';
-  // ⚙️ 與 admin.html 使用同一個 Apps Script 部署網址
-  const API_URL = 'https://script.google.com/macros/s/AKfycbyGVndScQk1I5BcrsrPVd5El-MhHbVeSn_q6AXFtLLItep5fbRAhIG1WYtdapiVtH8/exec';
+  // 本機版：Mac 定時把只含公開欄位的 board.json 推送到同一個 GitHub Pages repo
+  const DATA_URL = 'board.json';
   const REFRESH_MS = 5 * 60 * 1000;
   const PALETTE = ['#3b82f6', '#8b5cf6', '#ec4899', '#f59e0b', '#14b8a6', '#f43f5e', '#06b6d4', '#64748b'];
   const TYPE_INFO = { new: ['建倉 NEW', 'b-new'], add: ['加碼 ADD', 'b-add'], buy: ['加碼 ADD', 'b-add'], reduce: ['減碼 REDUCE', 'b-reduce'], sell: ['減碼 REDUCE', 'b-reduce'], clear: ['清倉 CLEAR', 'b-clear'] };
@@ -181,10 +181,13 @@
     const box = $('holdings');
     const items = Array.isArray(list) ? list : [];
     if (!items.length) { box.replaceChildren(h('span', { style: { color: '#cbd5e1', fontWeight: 800, fontSize: '14px' }, text: '目前無持倉資料' })); return; }
+    // 沒有提供漲跌（預設，避免轉發受授權限制的行情）時只顯示代號
+    const anyChange = items.some(it => it.changePct !== null && it.changePct !== undefined && isFinite(it.changePct));
+    $('change-chip').hidden = !anyChange;
     box.replaceChildren.apply(box, items.map(it => {
       const sym = String(it.symbol || '');
       const c = it.changePct;
-      const ch = (c === null || c === undefined || !isFinite(c))
+      const ch = !anyChange ? null : (c === null || c === undefined || !isFinite(c))
         ? h('small', { class: 'flat', text: '—' })
         : h('small', { class: c > 0 ? 'up' : c < 0 ? 'down' : 'flat', text: (c >= 0 ? '▲' : '▼') + Math.abs(c).toFixed(2) + '%' });
       return h('a', { class: 'holding', href: quoteUrl(sym), target: '_blank', rel: 'noopener noreferrer' }, [sym, ch]);
@@ -247,8 +250,7 @@
 
   async function load() {
     try {
-      if (API_URL.indexOf('REPLACE_WITH') >= 0) throw new Error('setup');
-      const res = await fetch(API_URL + '?action=public_board', { cache: 'no-store' });
+      const res = await fetch(DATA_URL + '?t=' + Math.floor(Date.now() / 60000), { cache: 'no-store' });
       if (!res.ok) throw new Error('http');
       const text = await res.text();
       const json = JSON.parse(text);
