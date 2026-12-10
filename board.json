@@ -1,41 +1,41 @@
 {
  "status": "success",
  "version": "7.1.0",
- "generatedAt": "2026-12-10T15:33:00.841Z",
+ "generatedAt": "2026-12-10T23:16:16.378Z",
  "allocation": [
   {
-   "name": "💾 半導體",
-   "pct": 21.3,
-   "isCash": false
-  },
-  {
    "name": "💵 現金 (Cash)",
-   "pct": 20.7,
+   "pct": 20.9,
    "isCash": true
   },
   {
+   "name": "💾 半導體",
+   "pct": 20.8,
+   "isCash": false
+  },
+  {
    "name": "🧬 生技醫療",
-   "pct": 18.4,
+   "pct": 19.3,
    "isCash": false
   },
   {
    "name": "💻 科技雲端",
-   "pct": 15.1,
+   "pct": 14.9,
    "isCash": false
   },
   {
    "name": "⚡ 能源電力",
-   "pct": 13.0,
+   "pct": 12.8,
    "isCash": false
   },
   {
    "name": "🛡️ 國防航天",
-   "pct": 8.4,
+   "pct": 8.3,
    "isCash": false
   },
   {
    "name": "🏭 工業基建",
-   "pct": 3.1,
+   "pct": 3.0,
    "isCash": false
   }
  ],
