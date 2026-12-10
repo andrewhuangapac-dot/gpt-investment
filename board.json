@@ -1,0 +1,207 @@
+{
+ "status": "success",
+ "version": "7.1.0",
+ "generatedAt": "2026-12-10T13:58:42.753Z",
+ "allocation": [
+  {
+   "name": "💵 現金 (Cash)",
+   "pct": 21.1,
+   "isCash": true
+  },
+  {
+   "name": "💾 半導體",
+   "pct": 20.6,
+   "isCash": false
+  },
+  {
+   "name": "🧬 生技醫療",
+   "pct": 18.2,
+   "isCash": false
+  },
+  {
+   "name": "💻 科技雲端",
+   "pct": 15.1,
+   "isCash": false
+  },
+  {
+   "name": "⚡ 能源電力",
+   "pct": 13.3,
+   "isCash": false
+  },
+  {
+   "name": "🛡️ 國防航天",
+   "pct": 8.5,
+   "isCash": false
+  },
+  {
+   "name": "🏭 工業基建",
+   "pct": 3.2,
+   "isCash": false
+  }
+ ],
+ "holdings": [
+  {
+   "symbol": "ALB",
+   "changePct": null
+  },
+  {
+   "symbol": "AMKR",
+   "changePct": null
+  },
+  {
+   "symbol": "AMZN",
+   "changePct": null
+  },
+  {
+   "symbol": "AVAV",
+   "changePct": null
+  },
+  {
+   "symbol": "BWXT",
+   "changePct": null
+  },
+  {
+   "symbol": "CI",
+   "changePct": null
+  },
+  {
+   "symbol": "CRDO",
+   "changePct": null
+  },
+  {
+   "symbol": "EME",
+   "changePct": null
+  },
+  {
+   "symbol": "ETN",
+   "changePct": null
+  },
+  {
+   "symbol": "GOOGL",
+   "changePct": null
+  },
+  {
+   "symbol": "GPCR",
+   "changePct": null
+  },
+  {
+   "symbol": "HUBB",
+   "changePct": null
+  },
+  {
+   "symbol": "HWM",
+   "changePct": null
+  },
+  {
+   "symbol": "KTOS",
+   "changePct": null
+  },
+  {
+   "symbol": "LEU",
+   "changePct": null
+  },
+  {
+   "symbol": "LHX",
+   "changePct": null
+  },
+  {
+   "symbol": "MP",
+   "changePct": null
+  },
+  {
+   "symbol": "MTZ",
+   "changePct": null
+  },
+  {
+   "symbol": "MU",
+   "changePct": null
+  },
+  {
+   "symbol": "NVDA",
+   "changePct": null
+  },
+  {
+   "symbol": "NVT",
+   "changePct": null
+  },
+  {
+   "symbol": "ORCL",
+   "changePct": null
+  },
+  {
+   "symbol": "POWL",
+   "changePct": null
+  },
+  {
+   "symbol": "REGN",
+   "changePct": null
+  },
+  {
+   "symbol": "SNDK",
+   "changePct": null
+  },
+  {
+   "symbol": "STX",
+   "changePct": null
+  },
+  {
+   "symbol": "TSM",
+   "changePct": null
+  },
+  {
+   "symbol": "UBER",
+   "changePct": null
+  },
+  {
+   "symbol": "VKTX",
+   "changePct": null
+  },
+  {
+   "symbol": "VRT",
+   "changePct": null
+  },
+  {
+   "symbol": "XYL",
+   "changePct": null
+  }
+ ],
+ "signals": [
+  {
+   "date": "2026-12-10",
+   "type": "Add",
+   "symbol": "MU",
+   "price": 0.0,
+   "votes": 3.0,
+   "positionPct": 0.0,
+   "analysis": ""
+  },
+  {
+   "date": "2026-12-10",
+   "type": "Add",
+   "symbol": "NVDA",
+   "price": 0.0,
+   "votes": 3.0,
+   "positionPct": 0.0,
+   "analysis": ""
+  },
+  {
+   "date": "2026-12-07",
+   "type": "Add",
+   "symbol": "GOOGL",
+   "price": 0.0,
+   "votes": 3.0,
+   "positionPct": 0.0,
+   "analysis": ""
+  }
+ ],
+ "videos": [],
+ "rules": {
+  "windowDays": 7,
+  "maxVotes": 5,
+  "buyMinVotes": 3,
+  "sellMinVotes": 2
+ },
+ "disclosure": "訊號公開規則：每則最高 5 票；建倉／加碼需 ≥ 3 票、減碼／清倉需 ≥ 2 票才會顯示，僅顯示近 7 日。票數由版主依自身評估流程登錄。AI 觀點由 AI 生成。",
+ "disclaimer": "本頁內容為個人投資紀錄與 AI 生成觀點，僅供參考，不構成任何投資建議、要約或招攬。投資有風險，請自行判斷並承擔責任。",
+ "aiModel": "AI"
+}
