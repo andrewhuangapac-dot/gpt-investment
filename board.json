@@ -1,7 +1,7 @@
 {
  "status": "success",
  "version": "7.1.0",
- "generatedAt": "2026-12-11T23:16:01.288Z",
+ "generatedAt": "2026-12-13T23:15:19.547Z",
  "allocation": [
   {
    "name": "💵 現金 (Cash)",
@@ -188,15 +188,6 @@
    "date": "2026-12-10",
    "type": "Add",
    "symbol": "NVDA",
-   "price": 0.0,
-   "votes": 3.0,
-   "positionPct": 0.0,
-   "analysis": ""
-  },
-  {
-   "date": "2026-12-07",
-   "type": "Add",
-   "symbol": "GOOGL",
    "price": 0.0,
    "votes": 3.0,
    "positionPct": 0.0,
