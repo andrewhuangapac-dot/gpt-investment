@@ -1,7 +1,7 @@
 {
  "status": "success",
  "version": "7.1.0",
- "generatedAt": "2026-12-13T23:15:19.547Z",
+ "generatedAt": "2026-12-14T12:15:41.008Z",
  "allocation": [
   {
    "name": "💵 現金 (Cash)",
@@ -166,6 +166,24 @@
   }
  ],
  "signals": [
+  {
+   "date": "2026-12-14",
+   "type": "Reduce",
+   "symbol": "VKTX",
+   "price": 0.0,
+   "votes": 3.0,
+   "positionPct": 0.0,
+   "analysis": ""
+  },
+  {
+   "date": "2026-12-14",
+   "type": "Add",
+   "symbol": "NVDA",
+   "price": 0.0,
+   "votes": 4.0,
+   "positionPct": 0.0,
+   "analysis": ""
+  },
   {
    "date": "2026-12-11",
    "type": "Reduce",
