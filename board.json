@@ -1,7 +1,7 @@
 {
  "status": "success",
  "version": "7.1.0",
- "generatedAt": "2026-12-14T14:34:23.092Z",
+ "generatedAt": "2026-12-14T14:34:48.447Z",
  "allocation": [
   {
    "name": "💾 半導體",
@@ -10,7 +10,7 @@
   },
   {
    "name": "💵 現金 (Cash)",
-   "pct": 21.8,
+   "pct": 21.0,
    "isCash": true
   },
   {
@@ -36,6 +36,11 @@
   {
    "name": "🏭 工業基建",
    "pct": 3.1,
+   "isCash": false
+  },
+  {
+   "name": "📁 未分類",
+   "pct": 0.8,
    "isCash": false
   }
  ],
@@ -74,6 +79,10 @@
   },
   {
    "symbol": "ETN",
+   "changePct": null
+  },
+  {
+   "symbol": "FCX",
    "changePct": null
   },
   {
