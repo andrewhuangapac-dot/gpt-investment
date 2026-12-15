@@ -1,21 +1,21 @@
 {
  "status": "success",
  "version": "7.1.0",
- "generatedAt": "2026-12-14T23:16:06.013Z",
+ "generatedAt": "2026-12-15T23:15:52.710Z",
  "allocation": [
   {
    "name": "⚡ 半導體/元件",
-   "pct": 22.9,
+   "pct": 22.7,
    "isCash": false
   },
   {
    "name": "💵 現金 (Cash)",
-   "pct": 21.2,
+   "pct": 21.5,
    "isCash": true
   },
   {
    "name": "🧬 BIO生技",
-   "pct": 14.4,
+   "pct": 14.6,
    "isCash": false
   },
   {
@@ -25,22 +25,22 @@
   },
   {
    "name": "🛡️ 國防/核能",
-   "pct": 7.8,
+   "pct": 7.7,
    "isCash": false
   },
   {
    "name": "📱 大型科技",
-   "pct": 7.6,
+   "pct": 7.7,
    "isCash": false
   },
   {
    "name": "⛏️ 材料/礦業",
-   "pct": 6.1,
+   "pct": 6.0,
    "isCash": false
   },
   {
    "name": "🛒 消費/電商",
-   "pct": 5.7,
+   "pct": 5.6,
    "isCash": false
   },
   {
@@ -55,7 +55,7 @@
   },
   {
    "name": "📊 金融/保險",
-   "pct": 0.8,
+   "pct": 0.7,
    "isCash": false
   }
  ],
