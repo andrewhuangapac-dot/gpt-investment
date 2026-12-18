@@ -1,7 +1,7 @@
 {
  "status": "success",
  "version": "7.1.0",
- "generatedAt": "2026-12-18T14:35:51.143Z",
+ "generatedAt": "2026-12-18T14:36:29.995Z",
  "allocation": [
   {
    "name": "⚡ 半導體/元件",
@@ -10,7 +10,7 @@
   },
   {
    "name": "💵 現金 (Cash)",
-   "pct": 21.4,
+   "pct": 21.3,
    "isCash": true
   },
   {
@@ -35,7 +35,7 @@
   },
   {
    "name": "⛏️ 原材料/金屬",
-   "pct": 6.8,
+   "pct": 6.9,
    "isCash": false
   },
   {
