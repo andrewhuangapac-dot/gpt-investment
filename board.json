@@ -1,16 +1,16 @@
 {
  "status": "success",
  "version": "7.1.0",
- "generatedAt": "2026-12-18T14:31:31.550Z",
+ "generatedAt": "2026-12-18T14:33:32.730Z",
  "allocation": [
   {
    "name": "💵 現金 (Cash)",
-   "pct": 23.4,
+   "pct": 21.9,
    "isCash": true
   },
   {
    "name": "⚡ 半導體/元件",
-   "pct": 22.1,
+   "pct": 21.8,
    "isCash": false
   },
   {
@@ -35,12 +35,12 @@
   },
   {
    "name": "⛏️ 原材料/金屬",
-   "pct": 5.7,
+   "pct": 6.7,
    "isCash": false
   },
   {
    "name": "🛒 消費/電商",
-   "pct": 5.4,
+   "pct": 6.2,
    "isCash": false
   },
   {
@@ -161,10 +161,6 @@
   },
   {
    "symbol": "SNDK",
-   "changePct": null
-  },
-  {
-   "symbol": "STX",
    "changePct": null
   },
   {
