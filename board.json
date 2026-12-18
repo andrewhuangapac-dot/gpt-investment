@@ -1,7 +1,7 @@
 {
  "status": "success",
  "version": "7.1.0",
- "generatedAt": "2026-12-18T14:37:34.440Z",
+ "generatedAt": "2026-12-18T14:40:16.477Z",
  "allocation": [
   {
    "name": "⚡ 半導體/元件",
@@ -10,7 +10,7 @@
   },
   {
    "name": "💵 現金 (Cash)",
-   "pct": 21.4,
+   "pct": 19.7,
    "isCash": true
   },
   {
@@ -49,6 +49,11 @@
    "isCash": false
   },
   {
+   "name": "📁 未分類",
+   "pct": 1.7,
+   "isCash": false
+  },
+  {
    "name": "🏦 金融/保險",
    "pct": 0.7,
    "isCash": false
@@ -69,6 +74,10 @@
   },
   {
    "symbol": "AVAV",
+   "changePct": null
+  },
+  {
+   "symbol": "BKR",
    "changePct": null
   },
   {
@@ -157,6 +166,10 @@
   },
   {
    "symbol": "REGN",
+   "changePct": null
+  },
+  {
+   "symbol": "ROK",
    "changePct": null
   },
   {
