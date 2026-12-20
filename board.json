@@ -1,7 +1,7 @@
 {
  "status": "success",
  "version": "7.2.0",
- "generatedAt": "2026-12-19T12:45:05.426Z",
+ "generatedAt": "2026-12-20T23:15:51.732Z",
  "allocation": [
   {
    "name": "⚡ 半導體/元件",
@@ -192,26 +192,7 @@
    "changePct": null
   }
  ],
- "signals": [
-  {
-   "date": "2026-12-14",
-   "type": "Reduce",
-   "symbol": "VKTX",
-   "price": 0.0,
-   "votes": 3.0,
-   "positionPct": 0.0,
-   "analysis": ""
-  },
-  {
-   "date": "2026-12-14",
-   "type": "Add",
-   "symbol": "NVDA",
-   "price": 0.0,
-   "votes": 4.0,
-   "positionPct": 0.0,
-   "analysis": ""
-  }
- ],
+ "signals": [],
  "videos": [],
  "rules": {
   "windowDays": 7,
