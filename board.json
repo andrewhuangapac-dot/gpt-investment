@@ -1,7 +1,7 @@
 {
  "status": "success",
  "version": "7.2.0",
- "generatedAt": "2026-12-22T14:58:01.374Z",
+ "generatedAt": "2026-12-22T23:15:15.093Z",
  "allocation": [
   {
    "name": "📱 半導體封測",
@@ -10,7 +10,7 @@
   },
   {
    "name": "💵 現金 (Cash)",
-   "pct": 18.2,
+   "pct": 18.1,
    "isCash": true
   },
   {
@@ -25,7 +25,7 @@
   },
   {
    "name": "🏗️ 工業工程",
-   "pct": 9.7,
+   "pct": 9.6,
    "isCash": false
   },
   {
@@ -35,7 +35,7 @@
   },
   {
    "name": "⛏️ 金屬礦產",
-   "pct": 7.9,
+   "pct": 8.1,
    "isCash": false
   },
   {
