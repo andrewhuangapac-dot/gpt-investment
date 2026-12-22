@@ -1,7 +1,7 @@
 {
  "status": "success",
  "version": "7.2.0",
- "generatedAt": "2026-12-22T14:32:56.944Z",
+ "generatedAt": "2026-12-22T14:44:43.568Z",
  "allocation": [
   {
    "name": "⚡ 半導體/元件",
@@ -10,16 +10,16 @@
   },
   {
    "name": "💵 現金 (Cash)",
-   "pct": 18.9,
+   "pct": 18.1,
    "isCash": true
   },
   {
-   "name": "🛡️ 國防/航太",
-   "pct": 11.4,
+   "name": "🧬 BIO生技",
+   "pct": 11.3,
    "isCash": false
   },
   {
-   "name": "🧬 BIO生技",
+   "name": "🛡️ 國防/航太",
    "pct": 11.3,
    "isCash": false
   },
@@ -35,17 +35,22 @@
   },
   {
    "name": "⛏️ 材料/礦業",
-   "pct": 7.6,
+   "pct": 7.8,
    "isCash": false
   },
   {
    "name": "🛒 消費/電商",
-   "pct": 6.4,
+   "pct": 6.3,
    "isCash": false
   },
   {
    "name": "🏥 醫療設備",
    "pct": 3.0,
+   "isCash": false
+  },
+  {
+   "name": "📁 未分類",
+   "pct": 0.8,
    "isCash": false
   },
   {
@@ -165,6 +170,10 @@
   },
   {
    "symbol": "SNDK",
+   "changePct": null
+  },
+  {
+   "symbol": "STX",
    "changePct": null
   },
   {
