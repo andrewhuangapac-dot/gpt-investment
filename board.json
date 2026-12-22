@@ -1,7 +1,7 @@
 {
  "status": "success",
  "version": "7.2.0",
- "generatedAt": "2026-12-22T14:45:22.090Z",
+ "generatedAt": "2026-12-22T14:58:01.374Z",
  "allocation": [
   {
    "name": "📱 半導體封測",
@@ -10,7 +10,7 @@
   },
   {
    "name": "💵 現金 (Cash)",
-   "pct": 18.1,
+   "pct": 18.2,
    "isCash": true
   },
   {
@@ -20,7 +20,7 @@
   },
   {
    "name": "🧬 BIO生技",
-   "pct": 11.3,
+   "pct": 11.2,
    "isCash": false
   },
   {
