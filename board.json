@@ -1,11 +1,11 @@
 {
  "status": "success",
  "version": "7.2.0",
- "generatedAt": "2026-12-22T14:44:43.568Z",
+ "generatedAt": "2026-12-22T14:45:22.090Z",
  "allocation": [
   {
-   "name": "⚡ 半導體/元件",
-   "pct": 21.5,
+   "name": "📱 半導體封測",
+   "pct": 20.8,
    "isCash": false
   },
   {
@@ -14,47 +14,47 @@
    "isCash": true
   },
   {
+   "name": "🛒 電商與雲端",
+   "pct": 14.3,
+   "isCash": false
+  },
+  {
    "name": "🧬 BIO生技",
    "pct": 11.3,
    "isCash": false
   },
   {
-   "name": "🛡️ 國防/航太",
-   "pct": 11.3,
+   "name": "🏗️ 工業工程",
+   "pct": 9.7,
    "isCash": false
   },
   {
-   "name": "🏭 工業/材料",
-   "pct": 11.2,
+   "name": "⚛️ 核能與國防",
+   "pct": 8.7,
    "isCash": false
   },
   {
-   "name": "📱 大型科技",
-   "pct": 8.0,
+   "name": "⛏️ 金屬礦產",
+   "pct": 7.9,
    "isCash": false
   },
   {
-   "name": "⛏️ 材料/礦業",
-   "pct": 7.8,
+   "name": "🔌 高速互連",
+   "pct": 4.2,
    "isCash": false
   },
   {
-   "name": "🛒 消費/電商",
-   "pct": 6.3,
+   "name": "🛡️ 國防電子",
+   "pct": 3.3,
    "isCash": false
   },
   {
-   "name": "🏥 醫療設備",
-   "pct": 3.0,
+   "name": "🚁 國防航空",
+   "pct": 1.0,
    "isCash": false
   },
   {
-   "name": "📁 未分類",
-   "pct": 0.8,
-   "isCash": false
-  },
-  {
-   "name": "📊 金融/保險",
+   "name": "📊 金融保險",
    "pct": 0.7,
    "isCash": false
   }
