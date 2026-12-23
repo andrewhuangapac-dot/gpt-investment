@@ -1,7 +1,7 @@
 {
  "status": "success",
  "version": "7.2.0",
- "generatedAt": "2026-12-23T14:50:27.564Z",
+ "generatedAt": "2026-12-23T14:51:04.567Z",
  "allocation": [
   {
    "name": "📱 半導體封測",
@@ -15,12 +15,12 @@
   },
   {
    "name": "🏗️ 工業工程",
-   "pct": 17.2,
+   "pct": 17.3,
    "isCash": false
   },
   {
    "name": "🛒 電商與雲端",
-   "pct": 14.3,
+   "pct": 14.2,
    "isCash": false
   },
   {
@@ -30,12 +30,12 @@
   },
   {
    "name": "⚛️ 核能與國防",
-   "pct": 8.7,
+   "pct": 8.8,
    "isCash": false
   },
   {
    "name": "🔌 高速互連",
-   "pct": 4.2,
+   "pct": 4.1,
    "isCash": false
   },
   {
