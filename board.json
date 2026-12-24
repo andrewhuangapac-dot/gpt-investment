@@ -1,11 +1,11 @@
 {
  "status": "success",
  "version": "7.2.0",
- "generatedAt": "2026-12-24T14:35:01.346Z",
+ "generatedAt": "2026-12-24T14:35:43.314Z",
  "allocation": [
   {
    "name": "📱 半導體封測",
-   "pct": 20.2,
+   "pct": 20.3,
    "isCash": false
   },
   {
@@ -14,8 +14,8 @@
    "isCash": true
   },
   {
-   "name": "🏗️ 工業工程",
-   "pct": 16.4,
+   "name": "🏭 工業自動化",
+   "pct": 17.2,
    "isCash": false
   },
   {
@@ -29,32 +29,32 @@
    "isCash": false
   },
   {
-   "name": "⚛️ 核能與國防",
-   "pct": 8.8,
-   "isCash": false
-  },
-  {
-   "name": "🔌 高速互連",
-   "pct": 4.2,
+   "name": "☢️ 核能元件",
+   "pct": 8.7,
    "isCash": false
   },
   {
    "name": "🛡️ 國防電子",
-   "pct": 3.4,
+   "pct": 3.3,
    "isCash": false
   },
   {
-   "name": "🚁 國防航空",
-   "pct": 2.0,
+   "name": "🏥 醫療設備",
+   "pct": 3.0,
    "isCash": false
   },
   {
-   "name": "📁 未分類",
+   "name": "🔌 高速互連",
+   "pct": 2.5,
+   "isCash": false
+  },
+  {
+   "name": "🚁 國防無人機",
    "pct": 1.0,
    "isCash": false
   },
   {
-   "name": "📊 保險金融",
+   "name": "📊 保險",
    "pct": 0.7,
    "isCash": false
   }
