@@ -1,17 +1,17 @@
 {
  "status": "success",
  "version": "7.2.0",
- "generatedAt": "2026-12-29T14:34:47.111Z",
+ "generatedAt": "2026-12-29T14:35:22.274Z",
  "allocation": [
   {
-   "name": "💵 現金 (Cash)",
+   "name": "📱 半導體封測",
    "pct": 20.4,
-   "isCash": true
+   "isCash": false
   },
   {
-   "name": "📱 半導體封測",
+   "name": "💵 現金 (Cash)",
    "pct": 19.9,
-   "isCash": false
+   "isCash": true
   },
   {
    "name": "🏭 工業自動化",
@@ -20,17 +20,17 @@
   },
   {
    "name": "🛒 電商與雲端",
-   "pct": 12.3,
+   "pct": 12.2,
    "isCash": false
   },
   {
    "name": "🧬 BIO生技",
-   "pct": 9.7,
+   "pct": 9.8,
    "isCash": false
   },
   {
    "name": "☢️ 核能元件",
-   "pct": 8.7,
+   "pct": 8.8,
    "isCash": false
   },
   {
@@ -55,7 +55,7 @@
   },
   {
    "name": "📊 保險",
-   "pct": 0.8,
+   "pct": 0.7,
    "isCash": false
   }
  ],
