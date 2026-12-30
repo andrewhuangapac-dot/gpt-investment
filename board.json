@@ -1,21 +1,21 @@
 {
  "status": "success",
  "version": "7.2.0",
- "generatedAt": "2026-12-30T12:45:33.397Z",
+ "generatedAt": "2026-12-30T14:31:34.827Z",
  "allocation": [
   {
    "name": "💵 現金 (Cash)",
-   "pct": 21.5,
+   "pct": 20.3,
    "isCash": true
   },
   {
    "name": "📱 半導體封測",
-   "pct": 19.8,
+   "pct": 20.0,
    "isCash": false
   },
   {
    "name": "🏭 工業自動化",
-   "pct": 17.9,
+   "pct": 17.8,
    "isCash": false
   },
   {
@@ -30,7 +30,7 @@
   },
   {
    "name": "☢️ 核能元件",
-   "pct": 8.6,
+   "pct": 8.5,
    "isCash": false
   },
   {
@@ -45,7 +45,12 @@
   },
   {
    "name": "🔌 高速互連",
-   "pct": 2.7,
+   "pct": 2.8,
+   "isCash": false
+  },
+  {
+   "name": "📁 未分類",
+   "pct": 1.1,
    "isCash": false
   },
   {
@@ -174,6 +179,10 @@
   },
   {
    "symbol": "STX",
+   "changePct": null
+  },
+  {
+   "symbol": "TRMB",
    "changePct": null
   },
   {
