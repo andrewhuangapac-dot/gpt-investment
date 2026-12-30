@@ -1,11 +1,11 @@
 {
  "status": "success",
  "version": "7.2.0",
- "generatedAt": "2026-12-30T14:32:31.533Z",
+ "generatedAt": "2026-12-30T15:32:49.943Z",
  "allocation": [
   {
    "name": "💵 現金 (Cash)",
-   "pct": 20.3,
+   "pct": 20.5,
    "isCash": true
   },
   {
@@ -20,7 +20,7 @@
   },
   {
    "name": "🧬 BIO生技",
-   "pct": 9.7,
+   "pct": 9.5,
    "isCash": false
   },
   {
@@ -35,7 +35,7 @@
   },
   {
    "name": "🚁 國防無人機",
-   "pct": 7.0,
+   "pct": 7.1,
    "isCash": false
   },
   {
@@ -45,7 +45,7 @@
   },
   {
    "name": "🏭 工業自動化",
-   "pct": 4.3,
+   "pct": 4.2,
    "isCash": false
   },
   {
