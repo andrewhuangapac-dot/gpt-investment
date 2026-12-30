@@ -1,7 +1,7 @@
 {
  "status": "success",
  "version": "7.2.0",
- "generatedAt": "2026-12-30T14:31:34.827Z",
+ "generatedAt": "2026-12-30T14:32:31.533Z",
  "allocation": [
   {
    "name": "💵 現金 (Cash)",
@@ -10,17 +10,12 @@
   },
   {
    "name": "📱 半導體封測",
-   "pct": 20.0,
+   "pct": 15.8,
    "isCash": false
   },
   {
-   "name": "🏭 工業自動化",
-   "pct": 17.8,
-   "isCash": false
-  },
-  {
-   "name": "🛒 電商與雲端",
-   "pct": 11.9,
+   "name": "☁️ 雲端/AI基礎設施",
+   "pct": 13.6,
    "isCash": false
   },
   {
@@ -30,37 +25,47 @@
   },
   {
    "name": "☢️ 核能元件",
-   "pct": 8.5,
+   "pct": 8.6,
    "isCash": false
   },
   {
-   "name": "🛡️ 國防電子",
-   "pct": 3.3,
-   "isCash": false
-  },
-  {
-   "name": "🏥 醫療設備",
-   "pct": 3.0,
-   "isCash": false
-  },
-  {
-   "name": "🔌 高速互連",
-   "pct": 2.8,
-   "isCash": false
-  },
-  {
-   "name": "📁 未分類",
-   "pct": 1.1,
+   "name": "🔋 電池/新能源",
+   "pct": 8.4,
    "isCash": false
   },
   {
    "name": "🚁 國防無人機",
-   "pct": 0.9,
+   "pct": 7.0,
    "isCash": false
   },
   {
-   "name": "📊 保險",
+   "name": "🏗️ 工程建設",
+   "pct": 5.1,
+   "isCash": false
+  },
+  {
+   "name": "🏭 工業自動化",
+   "pct": 4.3,
+   "isCash": false
+  },
+  {
+   "name": "🚗 出行/平台",
+   "pct": 4.2,
+   "isCash": false
+  },
+  {
+   "name": "🔌 高速互連",
+   "pct": 1.8,
+   "isCash": false
+  },
+  {
+   "name": "📊 保險/金融",
    "pct": 0.7,
+   "isCash": false
+  },
+  {
+   "name": "🛢️ 能源服務",
+   "pct": 0.5,
    "isCash": false
   }
  ],
